@@ -1,0 +1,8 @@
+{
+  "uuid": "better-fcitx@leonix",
+  "name": "Better Fcitx",
+  "description": "Switch to default fcitx5 layout in GNOME Overview; restore after exit.",
+  "shell-version": ["49"],
+  "version": 3
+}
+
